@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int choice;
+    float r, b, h, area, circumference;
+    cout << "Enter your choice:\n";
+    cout << "1 -> Area of Circle\n";
+    cout << "2 -> Circumference of Circle\n";
+    cout << "3 -> Area of Triangle\n";
+    cout << "4 -> Your Choice\n";
+    cin >> choice;
+    switch (choice) {
+        case 1:
+            cout << "Enter r: ";
+            cin >> r;
+            area = 3.14159 * r * r;
+            cout << "Area of Circle = " << area << endl;
+            break;
+        case 2:
+            cout << "Enter r: ";
+            cin >> r;
+            circumference = 2 * 3.14159 * r;
+            cout << "Circumference of Circle = " << circumference << endl;
+            break;
+        case 3:
+            cout << "Enter b and h of triangle: ";
+            cin >> b >> h;
+            area = 0.5 * b * h;
+            cout << "Area of Triangle = " << area << endl;
+            break;
+        case 4:
+            cout << "You selected your own choice!" << endl;
+            break;
+        default:
+            cout << "Invalid choice." << endl;
+    }
+    return 0;
+}

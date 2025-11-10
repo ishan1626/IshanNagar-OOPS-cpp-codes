@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    
+    cout << "Name      : Ishan\n";
+    cout << "Reg No.   : 2428010180\n";
+    cout << "Section   : C\n";
+    cout << "Course    : B.Tech (CCE)\n";
+    
+    return 0;
+}

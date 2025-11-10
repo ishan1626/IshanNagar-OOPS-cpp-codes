@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num, i = 1, pos = 0, neg = 0, zero = 0;
+    do {
+        cout << "Enter number " << i << ": ";
+        cin >> num;
+        if (num > 0)
+            pos++;
+        else if (num < 0)
+            neg++;
+        else
+            zero++;
+        i++;
+    } while (i <= 10);
+    cout << "Positive numbers: " << pos << endl;
+    cout << "Negative numbers: " << neg << endl;
+    cout << "Zeroes: " << zero << endl;
+    return 0;
+}
+

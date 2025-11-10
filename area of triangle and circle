@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    float b, h, r, areaTriangle, areaCircle;
+    cout << "Enter base and height of triangle: ";
+    cin >> b >> h;
+    areaTriangle = 0.5 * b * h;
+    cout << "Area of Triangle = " << areaTriangle << endl;
+    cout << "Enter radius of circle: ";
+    cin >> r;
+    areaCircle = 3.14159 * r * r;
+    cout << "Area of Circle = " << areaCircle << endl;
+    return 0;
+}

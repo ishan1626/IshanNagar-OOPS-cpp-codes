@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cout << "Enter a number: ";
+    cin >> num;
+    if (num >= 0) {
+        if (num >= 10 && num <= 99)
+            cout << "It is a two-digit number." << endl;
+        else
+            cout << "Not a two-digit number." << endl;
+    } else {
+        if (num <= -10 && num >= -99)
+            cout << "It is a two-digit number." << endl;
+        else
+            cout << "Not a two-digit number." << endl;
+    }
+    return 0;
+}

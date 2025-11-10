@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num, firstEven = 0;
+    for (int i = 1; i <= 10; i++) {
+        cout << "Enter number " << i << ": ";
+        cin >> num;
+        if (num % 2 == 0 && firstEven == 0) {
+            firstEven = num;
+        }
+    }
+    if (firstEven != 0)
+        cout << "First even number = " << firstEven << endl;
+    else
+        cout << "No even number entered." << endl;
+    return 0;
+}

@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a[3][3], pos = 0, neg = 0;
+    cout << "Enter 3x3 matrix elements:" << endl;
+    for (int i = 0; i < 3; i++)
+        for (int j = 0; j < 3; j++) {
+            cin >> a[i][j];
+            if (a[i][j] > 0)
+                pos++;
+            else if (a[i][j] < 0)
+                neg++;
+        }
+    cout << "Positive numbers: " << pos << endl;
+    cout << "Negative numbers: " << neg << endl;
+    return 0;
+}
